@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style Preview — Mixed</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Inter:wght@400;500;600&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #080c14; color: #cdd6f4; font-family: 'Inter', sans-serif; min-height: 100vh; }
+  header { background: #0d1117; padding: 24px 40px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #1e3a5f; }
+  header h1 { font-family: 'Rajdhani', sans-serif; font-size: 30px; color: #58c4f6; letter-spacing: 3px; text-transform: uppercase; }
+  header .badge { background: #1e3a5f; color: #58c4f6; font-size: 12px; padding: 6px 14px; border-radius: 20px; letter-spacing: 1px; }
+  .container { max-width: 960px; margin: 0 auto; padding: 44px 24px; }
+  .section-label { font-size: 11px; letter-spacing: 3px; color: #58c4f6; text-transform: uppercase; margin-bottom: 18px; font-weight: 600; }
+
+  /* Class grid — Build #1 sizing */
+  .class-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 44px; }
+  .class-card { background: #0d1117; border: 1px solid #1e3a5f; border-radius: 10px; padding: 24px 14px; text-align: center; cursor: pointer; transition: all 0.2s; }
+  .class-card:hover, .class-card.active { border-color: #58c4f6; background: #111827; box-shadow: 0 0 16px rgba(88,196,246,0.15); }
+  .class-card .icon { font-size: 36px; margin-bottom: 10px; }
+  .class-card .name { font-family: 'Rajdhani', sans-serif; font-size: 15px; font-weight: 700; color: #8ab4d4; letter-spacing: 1px; text-transform: uppercase; }
+  .class-card.active .name { color: #58c4f6; }
+
+  /* AP Build variant tabs — Build #2 style */
+  .variant-tabs { display: flex; gap: 10px; margin-bottom: 20px; }
+  .tab { background: #0d1117; border: 1px solid #1e3a5f; color: #8ab4d4; padding: 10px 24px; border-radius: 6px; font-size: 14px; cursor: pointer; font-weight: 600; font-family: 'Rajdhani', sans-serif; letter-spacing: 1px; text-transform: uppercase; }
+  .tab.active { background: #1e3a5f; color: #58c4f6; border-color: #58c4f6; }
+
+  /* AP Rule box — Build #3 style, Build #2 colors */
+  .ap-box { background: #0d1117; border: 1px solid #1e3a5f; border-left: 3px solid #58c4f6; border-radius: 8px; padding: 18px 20px; margin-bottom: 32px; font-size: 14px; color: #8ab4d4; line-height: 1.8; }
+  .ap-box strong { color: #58c4f6; font-family: 'Rajdhani', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; display: block; margin-bottom: 6px; }
+
+  /* Build table — Build #2 layout, Build #1 sizing */
+  .build-table { background: #0d1117; border: 1px solid #1e3a5f; border-radius: 10px; overflow: hidden; }
+  .table-header { display: grid; grid-template-columns: 90px 1fr 150px 44px; padding: 14px 24px; background: #111827; font-size: 11px; letter-spacing: 2px; color: #58c4f6; text-transform: uppercase; font-weight: 600; }
+  .table-row { display: grid; grid-template-columns: 90px 1fr 150px 44px; padding: 16px 24px; border-top: 1px solid #1e3a5f; align-items: center; transition: background 0.15s; }
+  .table-row:hover { background: #111827; }
+
+  /* Crossed-out done rows — Build #3 style */
+  .table-row.done { opacity: 0.45; text-decoration: line-through; }
+  .table-row.done .level { color: #8ab4d4; }
+
+  .level { color: #58c4f6; font-weight: 700; font-size: 15px; font-family: 'Rajdhani', sans-serif; letter-spacing: 1px; }
+  .skill { color: #cdd6f4; font-size: 14px; font-weight: 500; }
+  .sp { color: #a6e3a1; font-size: 13px; }
+  .check { width: 20px; height: 20px; border: 2px solid #1e3a5f; border-radius: 4px; cursor: pointer; transition: all 0.15s; }
+  .check.done { background: #58c4f6; border-color: #58c4f6; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🍁 MapleStory Build Planner</h1>
+  <div class="badge">Pre-Big Bang Classic</div>
+</header>
+<div class="container">
+
+  <div class="section-label">Select Your Class</div>
+  <div class="class-grid">
+    <div class="class-card active"><div class="icon">⚔️</div><div class="name">Warrior</div></div>
+    <div class="class-card"><div class="icon">🔮</div><div class="name">Magician</div></div>
+    <div class="class-card"><div class="icon">🏹</div><div class="name">Bowman</div></div>
+    <div class="class-card"><div class="icon">🗡️</div><div class="name">Thief</div></div>
+    <div class="class-card"><div class="icon">🥊</div><div class="name">Pirate</div></div>
+  </div>
+
+  <div class="section-label">AP Build Variant</div>
+  <div class="variant-tabs">
+    <div class="tab active">Dexless</div>
+    <div class="tab">Low DEX</div>
+    <div class="tab">High DEX</div>
+  </div>
+  <div class="ap-box">
+    <strong>⚡ AP Rule — Dexless</strong>
+    Keep base DEX at 4 (minimum). Put ALL remaining AP into STR every level.
+    Meet DEX requirements for equipment through scrolling only — never raise base DEX.
+  </div>
+
+  <div class="section-label">SP Build — 1st Job (Levels 10–30)</div>
+  <div class="build-table">
+    <div class="table-header"><span>Level</span><span>Skill</span><span>SP Allocation</span><span>Done</span></div>
+    <div class="table-row done"><div class="level">Lv. 10</div><div class="skill">Improving HP Recovery</div><div class="sp">+1 SP → Total: 1</div><div class="check done"></div></div>
+    <div class="table-row done"><div class="level">Lv. 11</div><div class="skill">Improving HP Recovery</div><div class="sp">+3 SP → Total: 4</div><div class="check done"></div></div>
+    <div class="table-row"><div class="level">Lv. 12</div><div class="skill">Max HP Increase</div><div class="sp">+2 SP → Total: 2</div><div class="check"></div></div>
+    <div class="table-row"><div class="level">Lv. 13</div><div class="skill">Max HP Increase</div><div class="sp">+3 SP → Total: 5</div><div class="check"></div></div>
+    <div class="table-row"><div class="level">Lv. 15</div><div class="skill">Power Strike</div><div class="sp">+1 SP → Total: 1</div><div class="check"></div></div>
+  </div>
+
+</div>
+</body>
+</html>

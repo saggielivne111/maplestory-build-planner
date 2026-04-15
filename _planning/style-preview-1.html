@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style Preview 1 — Deep Dark RPG</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Open+Sans:wght@400;600&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0a0a0f; color: #e0d7c6; font-family: 'Open Sans', sans-serif; min-height: 100vh; }
+  header { background: linear-gradient(180deg, #1a0a2e 0%, #0a0a0f 100%); padding: 24px 40px; display: flex; align-items: center; gap: 16px; border-bottom: 1px solid #4a2d6e; }
+  header h1 { font-family: 'Cinzel', serif; font-size: 28px; color: #c8a84b; letter-spacing: 3px; text-shadow: 0 0 20px rgba(200,168,75,0.5); }
+  header span { font-size: 12px; color: #7a6b9a; letter-spacing: 2px; text-transform: uppercase; }
+  .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+  h2 { font-family: 'Cinzel', serif; color: #c8a84b; font-size: 20px; margin-bottom: 24px; letter-spacing: 2px; border-bottom: 1px solid #2a1a4a; padding-bottom: 12px; }
+  .class-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 40px; }
+  .class-card { background: #12102a; border: 1px solid #2a1a4a; border-radius: 8px; padding: 20px 12px; text-align: center; cursor: pointer; transition: all 0.2s; }
+  .class-card:hover, .class-card.active { border-color: #c8a84b; background: #1c1640; box-shadow: 0 0 12px rgba(200,168,75,0.2); }
+  .class-card .icon { font-size: 32px; margin-bottom: 8px; }
+  .class-card .name { font-size: 13px; font-weight: 600; color: #c8a84b; letter-spacing: 1px; }
+  .build-section { background: #12102a; border: 1px solid #2a1a4a; border-radius: 10px; padding: 28px; }
+  .level-row { display: flex; align-items: center; gap: 16px; padding: 12px 0; border-bottom: 1px solid #1e1c38; }
+  .level-row:last-child { border-bottom: none; }
+  .level-badge { background: #2a1a4a; color: #c8a84b; font-family: 'Cinzel', serif; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 4px; min-width: 70px; text-align: center; }
+  .skill-name { color: #a89dc8; font-weight: 600; min-width: 160px; }
+  .sp-points { color: #7ab84a; font-size: 13px; }
+  .checkbox { width: 18px; height: 18px; border: 2px solid #4a2d6e; border-radius: 3px; margin-left: auto; cursor: pointer; }
+  .checked { background: #c8a84b; border-color: #c8a84b; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>⚔ MapleStory Build Planner</h1>
+    <span>Pre-Big Bang Edition</span>
+  </div>
+</header>
+<div class="container">
+  <h2>SELECT YOUR CLASS</h2>
+  <div class="class-grid">
+    <div class="class-card active"><div class="icon">⚔️</div><div class="name">Warrior</div></div>
+    <div class="class-card"><div class="icon">🔮</div><div class="name">Magician</div></div>
+    <div class="class-card"><div class="icon">🏹</div><div class="name">Bowman</div></div>
+    <div class="class-card"><div class="icon">🗡️</div><div class="name">Thief</div></div>
+    <div class="class-card"><div class="icon">🥊</div><div class="name">Pirate</div></div>
+  </div>
+  <h2>SP BUILD — WARRIOR 1ST JOB (LVL 10–30)</h2>
+  <div class="build-section">
+    <div class="level-row"><div class="level-badge">Lv. 10</div><div class="skill-name">Improving HP Recovery</div><div class="sp-points">+1 SP → Total: 1</div><div class="checkbox checked"></div></div>
+    <div class="level-row"><div class="level-badge">Lv. 11</div><div class="skill-name">Improving HP Recovery</div><div class="sp-points">+3 SP → Total: 4</div><div class="checkbox checked"></div></div>
+    <div class="level-row"><div class="level-badge">Lv. 12</div><div class="skill-name">Max HP Increase</div><div class="sp-points">+2 SP → Total: 2</div><div class="checkbox"></div></div>
+    <div class="level-row"><div class="level-badge">Lv. 13</div><div class="skill-name">Max HP Increase</div><div class="sp-points">+3 SP → Total: 5</div><div class="checkbox"></div></div>
+    <div class="level-row"><div class="level-badge">Lv. 15</div><div class="skill-name">Power Strike</div><div class="sp-points">+1 SP → Total: 1</div><div class="checkbox"></div></div>
+  </div>
+</div>
+</body>
+</html>

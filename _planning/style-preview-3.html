@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style Preview 3 — Classic Maple Dark</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #1a1a2e; color: #e2e2f0; font-family: 'Inter', sans-serif; min-height: 100vh; }
+  header { background: #16213e; padding: 16px 40px; display: flex; align-items: center; gap: 20px; border-bottom: 3px solid #e94560; }
+  header h1 { font-family: 'Press Start 2P', monospace; font-size: 16px; color: #e94560; line-height: 1.5; }
+  header .sub { font-size: 11px; color: #a0a0c0; }
+  .container { max-width: 920px; margin: 0 auto; padding: 32px 20px; }
+  .panel { background: #16213e; border: 2px solid #0f3460; border-radius: 4px; padding: 24px; margin-bottom: 24px; }
+  .panel-title { font-family: 'Press Start 2P', monospace; font-size: 10px; color: #e94560; margin-bottom: 20px; letter-spacing: 1px; }
+  .class-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+  .class-card { background: #0f3460; border: 2px solid #1a4a80; border-radius: 4px; padding: 16px 8px; text-align: center; cursor: pointer; transition: all 0.15s; }
+  .class-card:hover, .class-card.active { border-color: #e94560; background: #1a1a2e; }
+  .class-card .icon { font-size: 26px; margin-bottom: 6px; }
+  .class-card .name { font-family: 'Press Start 2P', monospace; font-size: 7px; color: #a0c4ff; }
+  .class-card.active .name { color: #e94560; }
+  .variant-row { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
+  .tag { background: #0f3460; border: 1px solid #1a4a80; color: #a0c4ff; padding: 6px 14px; border-radius: 2px; font-size: 12px; cursor: pointer; font-weight: 500; }
+  .tag.active { background: #e94560; border-color: #e94560; color: white; }
+  .level-guide { display: flex; flex-direction: column; gap: 0; }
+  .guide-row { display: grid; grid-template-columns: 90px 1fr 130px 36px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #0f3460; transition: background 0.1s; }
+  .guide-row:hover { background: #1a1a2e; }
+  .guide-row.done { opacity: 0.45; text-decoration: line-through; }
+  .lv { font-family: 'Press Start 2P', monospace; font-size: 9px; color: #ffd700; }
+  .sk { font-size: 13px; color: #e2e2f0; font-weight: 500; }
+  .pts { font-size: 12px; color: #7bed9f; }
+  .cb { width: 16px; height: 16px; border: 2px solid #0f3460; border-radius: 2px; cursor: pointer; background: transparent; }
+  .cb.on { background: #e94560; border-color: #e94560; }
+  .ap-box { background: #0f3460; border-radius: 4px; padding: 14px 16px; margin-top: 20px; font-size: 13px; color: #a0c4ff; line-height: 1.8; }
+  .ap-box strong { color: #ffd700; font-family: 'Press Start 2P', monospace; font-size: 9px; display: block; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>MS BUILD<br>PLANNER</h1>
+    <div class="sub">Pre-Big Bang Classic</div>
+  </div>
+</header>
+<div class="container">
+  <div class="panel">
+    <div class="panel-title">▶ SELECT CLASS</div>
+    <div class="class-grid">
+      <div class="class-card active"><div class="icon">⚔️</div><div class="name">WARRIOR</div></div>
+      <div class="class-card"><div class="icon">🔮</div><div class="name">MAGE</div></div>
+      <div class="class-card"><div class="icon">🏹</div><div class="name">BOWMAN</div></div>
+      <div class="class-card"><div class="icon">🗡️</div><div class="name">THIEF</div></div>
+      <div class="class-card"><div class="icon">🥊</div><div class="name">PIRATE</div></div>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="panel-title">▶ AP BUILD</div>
+    <div class="variant-row">
+      <div class="tag active">Dexless</div>
+      <div class="tag">Low DEX</div>
+      <div class="tag">High DEX</div>
+    </div>
+    <div class="ap-box">
+      <strong>⚡ DEX RULE</strong>
+      Keep base DEX at 4 (minimum). Put ALL remaining AP into STR every level.
+      Meet DEX requirements for gear through scrolling only.
+    </div>
+  </div>
+  <div class="panel">
+    <div class="panel-title">▶ SP BUILD — 1ST JOB (LVL 10–30)</div>
+    <div class="level-guide">
+      <div class="guide-row done"><div class="lv">LV 10</div><div class="sk">Improving HP Recovery</div><div class="pts">+1 SP (Total: 1)</div><div class="cb on"></div></div>
+      <div class="guide-row done"><div class="lv">LV 11</div><div class="sk">Improving HP Recovery</div><div class="pts">+3 SP (Total: 4)</div><div class="cb on"></div></div>
+      <div class="guide-row"><div class="lv">LV 12</div><div class="sk">Max HP Increase</div><div class="pts">+2 SP (Total: 2)</div><div class="cb"></div></div>
+      <div class="guide-row"><div class="lv">LV 13</div><div class="sk">Max HP Increase</div><div class="pts">+3 SP (Total: 5)</div><div class="cb"></div></div>
+      <div class="guide-row"><div class="lv">LV 15</div><div class="sk">Power Strike</div><div class="pts">+1 SP (Total: 1)</div><div class="cb"></div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

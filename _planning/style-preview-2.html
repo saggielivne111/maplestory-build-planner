@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style Preview 2 — Neon Maple</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Inter:wght@400;500;600&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #080c14; color: #cdd6f4; font-family: 'Inter', sans-serif; min-height: 100vh; }
+  header { background: #0d1117; padding: 20px 40px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #1e3a5f; }
+  header h1 { font-family: 'Rajdhani', sans-serif; font-size: 26px; color: #58c4f6; letter-spacing: 2px; text-transform: uppercase; }
+  header .badge { background: #1e3a5f; color: #58c4f6; font-size: 11px; padding: 4px 10px; border-radius: 20px; letter-spacing: 1px; }
+  .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+  .section-label { font-size: 11px; letter-spacing: 3px; color: #58c4f6; text-transform: uppercase; margin-bottom: 16px; }
+  .class-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-bottom: 40px; }
+  .class-card { background: #0d1117; border: 1px solid #1e3a5f; border-radius: 6px; padding: 18px 8px; text-align: center; cursor: pointer; transition: all 0.2s; }
+  .class-card:hover, .class-card.active { border-color: #58c4f6; background: #111827; box-shadow: 0 0 16px rgba(88,196,246,0.15); }
+  .class-card .icon { font-size: 28px; margin-bottom: 6px; }
+  .class-card .name { font-size: 12px; font-weight: 600; color: #8ab4d4; text-transform: uppercase; letter-spacing: 1px; }
+  .class-card.active .name { color: #58c4f6; }
+  .variant-tabs { display: flex; gap: 8px; margin-bottom: 24px; }
+  .tab { background: #0d1117; border: 1px solid #1e3a5f; color: #8ab4d4; padding: 8px 20px; border-radius: 4px; font-size: 13px; cursor: pointer; font-weight: 500; }
+  .tab.active { background: #1e3a5f; color: #58c4f6; border-color: #58c4f6; }
+  .build-table { background: #0d1117; border: 1px solid #1e3a5f; border-radius: 8px; overflow: hidden; }
+  .table-header { display: grid; grid-template-columns: 80px 1fr 120px 40px; padding: 12px 20px; background: #111827; font-size: 11px; letter-spacing: 2px; color: #58c4f6; text-transform: uppercase; }
+  .table-row { display: grid; grid-template-columns: 80px 1fr 120px 40px; padding: 14px 20px; border-top: 1px solid #1e3a5f; align-items: center; transition: background 0.15s; }
+  .table-row:hover { background: #111827; }
+  .table-row.done { opacity: 0.5; }
+  .level { color: #58c4f6; font-weight: 600; font-size: 14px; }
+  .skill { color: #cdd6f4; font-size: 14px; }
+  .sp { color: #a6e3a1; font-size: 13px; }
+  .check { width: 18px; height: 18px; border: 2px solid #1e3a5f; border-radius: 3px; cursor: pointer; }
+  .check.done { background: #58c4f6; border-color: #58c4f6; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🍁 MS Build Planner</h1>
+  <div class="badge">Pre-Big Bang</div>
+</header>
+<div class="container">
+  <div class="section-label">Choose Your Class</div>
+  <div class="class-grid">
+    <div class="class-card active"><div class="icon">⚔️</div><div class="name">Warrior</div></div>
+    <div class="class-card"><div class="icon">🔮</div><div class="name">Magician</div></div>
+    <div class="class-card"><div class="icon">🏹</div><div class="name">Bowman</div></div>
+    <div class="class-card"><div class="icon">🗡️</div><div class="name">Thief</div></div>
+    <div class="class-card"><div class="icon">🥊</div><div class="name">Pirate</div></div>
+  </div>
+  <div class="section-label">AP Build Variant</div>
+  <div class="variant-tabs">
+    <div class="tab active">Dexless</div>
+    <div class="tab">Low DEX</div>
+    <div class="tab">High DEX</div>
+  </div>
+  <div class="section-label">SP Build — 1st Job (Levels 10–30)</div>
+  <div class="build-table">
+    <div class="table-header"><span>Level</span><span>Skill</span><span>SP</span><span></span></div>
+    <div class="table-row done"><div class="level">10</div><div class="skill">Improving HP Recovery</div><div class="sp">+1 → Total: 1</div><div class="check done"></div></div>
+    <div class="table-row done"><div class="level">11</div><div class="skill">Improving HP Recovery</div><div class="sp">+3 → Total: 4</div><div class="check done"></div></div>
+    <div class="table-row"><div class="level">12</div><div class="skill">Max HP Increase</div><div class="sp">+2 → Total: 2</div><div class="check"></div></div>
+    <div class="table-row"><div class="level">13</div><div class="skill">Max HP Increase</div><div class="sp">+3 → Total: 5</div><div class="check"></div></div>
+    <div class="table-row"><div class="level">15</div><div class="skill">Power Strike</div><div class="sp">+1 → Total: 1</div><div class="check"></div></div>
+  </div>
+</div>
+</body>
+</html>

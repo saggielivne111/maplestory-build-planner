@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --maple-bg: #080c14;
+  --maple-surface: #0d1117;
+  --maple-surface-2: #111827;
+  --maple-border: #1e3a5f;
+  --maple-accent: #58c4f6;
+  --maple-accent-dim: #1e3a5f;
+  --maple-text: #cdd6f4;
+  --maple-text-muted: #8ab4d4;
+  --maple-sp: #a6e3a1;
+  --maple-gold: #c8a94a;
+  --maple-gold-dim: rgba(200,169,74,0.15);
+  --class-color: var(--maple-accent);
+  --class-glow: rgba(88,196,246,0.15);
+}
+
+/* Per-class color theming */
+[data-class="warrior"]  { --class-color: #c0392b; --class-glow: rgba(192,57,43,0.25); }
+[data-class="magician"] { --class-color: #9b59b6; --class-glow: rgba(155,89,182,0.25); }
+[data-class="bowman"]   { --class-color: #27ae60; --class-glow: rgba(39,174,96,0.25); }
+[data-class="thief"]    { --class-color: #8e44ad; --class-glow: rgba(52,0,80,0.4); }
+[data-class="pirate"]   { --class-color: #e67e22; --class-glow: rgba(230,126,34,0.25); }
+
+@theme inline {
+  --color-maple-bg: var(--maple-bg);
+  --color-maple-surface: var(--maple-surface);
+  --color-maple-surface2: var(--maple-surface-2);
+  --color-maple-border: var(--maple-border);
+  --color-maple-accent: var(--maple-accent);
+  --color-maple-text: var(--maple-text);
+  --color-maple-muted: var(--maple-text-muted);
+  --color-maple-sp: var(--maple-sp);
+  --font-heading: var(--font-rajdhani);
+  --font-body: var(--font-inter);
+}
+
+body {
+  background-color: var(--maple-bg);
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(88,196,246,0.04) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(155,89,182,0.04) 0%, transparent 50%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Ccircle cx='50' cy='80' r='1' fill='%23ffffff' opacity='0.15'/%3E%3Ccircle cx='150' cy='30' r='0.5' fill='%23ffffff' opacity='0.2'/%3E%3Ccircle cx='320' cy='150' r='1' fill='%23ffffff' opacity='0.1'/%3E%3Ccircle cx='200' cy='280' r='0.5' fill='%23ffffff' opacity='0.2'/%3E%3Ccircle cx='370' cy='350' r='1' fill='%23ffffff' opacity='0.12'/%3E%3Ccircle cx='80' cy='320' r='0.5' fill='%23ffffff' opacity='0.18'/%3E%3C/svg%3E");
+  background-size: cover, cover, 400px 400px;
+  color: var(--maple-text);
+}
+
+/* Build row tooltip-style hover */
+.build-row:hover {
+  background-color: rgba(88,196,246,0.04) !important;
+  box-shadow: inset 3px 0 0 var(--class-color);
+}
